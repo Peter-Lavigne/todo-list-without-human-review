@@ -1,0 +1,5 @@
+export HOLDOUT__test_create__description="Call dentist"
+export HOLDOUT__test_create_errors_for_surrogate_character__surrogate_codepoint=55296
+export HOLDOUT__test_list__description1="Pay bills"
+export HOLDOUT__test_list__description2="Clean kitchen"
+export HOLDOUT__test_delete__description="Clean house"
